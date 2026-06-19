@@ -1,0 +1,19 @@
+# 실습용 임시 폴더 (각 모듈 실습에서 만드는 연습 저장소)
+practice-*/
+git-init-test/
+Hello-World/
+Spoon-Knife/
+*-hotfix/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 편집기
+.vscode/
+.idea/
+
+# 임시
+*.tmp
+*.log
